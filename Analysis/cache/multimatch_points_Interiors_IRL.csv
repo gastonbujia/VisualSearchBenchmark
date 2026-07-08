@@ -1,0 +1,17 @@
+dataset,model,image,hmMM,whMM
+Interiors,IRL,grayscale_15_opensource.jpg,0.8349258773532828,0.8524836535065028
+Interiors,IRL,grayscale_58_oliva.jpg,0.7943354641012359,0.8721809078942283
+Interiors,IRL,grayscale_28_oliva.jpg,0.6758455895463579,0.8783887209043346
+Interiors,IRL,grayscale_33_oliva.jpg,0.8637380012816601,0.878760711165473
+Interiors,IRL,grayscale_18_housebeautiful.jpg,0.78677192239693,0.8585586434922432
+Interiors,IRL,grayscale_4_oliva.jpg,0.8127838376128763,0.853448296833494
+Interiors,IRL,grayscale_55_oliva.jpg,0.7726919429667208,0.862685023076305
+Interiors,IRL,grayscale_2_housebeautiful.jpg,0.7783466009038854,0.859280858979172
+Interiors,IRL,grayscale_36_housebeautiful.jpg,0.7888365752234916,0.8778428434318774
+Interiors,IRL,grayscale_61_oliva.jpg,0.7892057350885293,0.8792375731125938
+Interiors,IRL,grayscale_85_oliva.jpg,0.7833020077178626,0.8223945118842615
+Interiors,IRL,grayscale_1_housebeautiful.jpg,0.8386216953856743,0.8577953053598594
+Interiors,IRL,grayscale_43_oliva.jpg,0.8311134230212682,0.8615912031979021
+Interiors,IRL,grayscale_10_opensource.jpg,0.7864636971388752,0.8262079250503589
+Interiors,IRL,grayscale_20_opensource.jpg,0.7860052002772767,0.8703854793787268
+Interiors,IRL,grayscale_84_oliva.jpg,0.7991929644308939,0.836075741886714
