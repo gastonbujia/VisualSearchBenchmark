@@ -37,9 +37,10 @@ class ELMModel:
         # Compute the expected information gain map
         self.expected_information_gain_map(expected_ig_map, posterior)
         
-        # Save the entropy map reduction
+        # Save the map the model maximizes (used by human scanpath prediction) and the posterior
         if self.save_probability_maps:
-            utils.save_probability_map(output_path, image_name, posterior, fixation_number, map_type='probability_maps')
+            utils.save_probability_map(output_path, image_name, expected_ig_map, fixation_number, map_type='probability_maps')
+            utils.save_probability_map(output_path, image_name, posterior, fixation_number, map_type='posterior_maps')
         
         # Get the fixation which minimizes the expected entropy
         coordinates = np.where(expected_ig_map == np.amax(expected_ig_map))
